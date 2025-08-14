@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>GoogleClone</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            background-image: url(bamboo.jpg);
+            background-size: cover;
+            height: 100dvh;
+            width: 100dvw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .center h1 {
+            font-size: 80px;
+            color: white;
+        }
+
+        .center {
+            background-color: rgba(222, 20, 20, 0);
+            /* height: 40%; */
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .ion {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 80%;
+            height: 40px;
+            background-color: white;
+            display: flex;
+            justify-content: space-evenly;
+            border-radius: 20px;
+            font-size: 20px;
+            padding: 1px;
+        }
+
+        .form-tag1 {
+            width: 80%;
+        }
+
+        .form-tag2 {
+            width: 100%;
+            border: none;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .s-box {
+            width: 80px;
+            /* height: 80px; */
+            /* border-radius: 10px; */
+            background-color: rgba(255, 255, 255, 0);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color:white;
+            font-size: 15px;
+            transition-duration: 0.4s;
+        }
+        .s-box:hover{
+            background-color: rgba(255, 255, 255, 0.594);
+            cursor: pointer;
+            .dot{
+                color: white;
+            }
+            
+        }
+        
+        .icons {
+            display: flex;
+            width: 80%;
+            justify-content: space-evenly;
+            padding: 10px;
+
+        }
+        .circle{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            /* background-color: yellow; */
+            background-image: url(Siraj.png);
+            background-size: cover;
+            background-position: center;
+        }
+        .dot{
+            width: 90%;
+            text-align: end;
+            color:rgba(255, 255, 255, 0.041) ;
+            transition-duration: 0.8s;
+        } 
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="center">
+            <h1>Google</h1>
+            <div class="ion">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <form class="form-tag1" action="https://in.search.yahoo.com/search" name="fr">
+                    <input class="form-tag2" type="text" placeholder="Search Google or type a URL">
+                </form>
+                <i class="fa-solid fa-microphone"></i>
+                <i class="fa-solid fa-camera"></i>
+            </div>
+            <div class="icons">
+                <div class="s-box">
+                    <div class="dot">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+
+                    </div>
+                    <p>Siraj</p>
+                </div>
+                <div class="s-box">
+                    <div class="dot">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+
+                    </div>
+                    <p>Siraj</p>
+                </div>
+                <div class="s-box">
+                    <div class="dot">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+
+                    </div>
+                    <p>Siraj</p>
+                </div>
+                <div class="s-box">
+                    <div class="dot">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+
+                    </div>
+                    <p>Siraj</p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
